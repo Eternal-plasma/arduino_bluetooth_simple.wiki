@@ -7,6 +7,6 @@ To hook up please follow this image and adjust to your Arduino model/type
 
 
 If you have problems with upload please check your com port and model.
-If you receive weird things in the serial monitor please be sure that all connections are solid and not floating 
+If you receive weird things in the serial monitor please be sure that all connections are solid and not floating.
 
 
